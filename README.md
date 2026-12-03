@@ -16,61 +16,36 @@ I build systems that make intelligent software **reliable**: agents that check t
 
 ### `> featured_systems`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/nataliThaerAbushbak/ContextGuard"><img src="assets/generated/card-1.svg" width="49%" alt="ContextGuard"/></a>
+<a href="https://github.com/nataliThaerAbushbak/ChangeGuard"><img src="assets/generated/card-2.svg" width="49%" alt="ChangeGuard"/></a>
+<a href="https://github.com/nataliThaerAbushbak/Body-Mass-Health-Assistant-Web-App"><img src="assets/generated/card-3.svg" width="49%" alt="Body-Mass-Health-Assistant-Web-App"/></a>
+<a href="https://github.com/nataliThaerAbushbak/spendwise-flutter"><img src="assets/generated/card-4.svg" width="49%" alt="spendwise-flutter"/></a>
+<a href="https://github.com/nataliThaerAbushbak/Chat-app"><img src="assets/generated/card-5.svg" width="49%" alt="Chat-app"/></a>
+<a href="https://github.com/nataliThaerAbushbak/Recipe_app"><img src="assets/generated/card-6.svg" width="49%" alt="Recipe_app"/></a>
+</p>
 
-**[🛰️ ContextGuard](https://github.com/nataliThaerAbushbak/ContextGuard)**<br/>
-<sub>TypeScript · React · Gemini · Multimodal AI</sub>
+<p align="center"><sub>Live demos: <a href="https://bmiassistantapp-c5drfa3w.b4a.run/">Body Mass Health Assistant ↗</a> · <a href="https://spendwise-flutter.vercel.app">SpendWise ↗</a></sub></p>
 
-An AI visual acceptance-testing tool. It validates app interfaces against documented requirements, finds the discrepancies and automates the QA report.
+### `> architecture`
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/generated/architecture.svg" width="100%" alt="System architecture of ContextGuard and ChangeGuard"/>
 
-**[🛡️ ChangeGuard](https://github.com/nataliThaerAbushbak/ChangeGuard)**<br/>
-<sub>Python · Claude Code · Static analysis</sub>
+### `> research`
 
-A lightweight, token-efficient Claude Code skill that does code impact analysis, regression detection and scope enforcement for AI-assisted development.
+<img src="assets/generated/research.svg" width="100%" alt="Research focus: AI evaluation, agent reliability, human-in-the-loop QA"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[🩺 Body Mass Health Assistant](https://github.com/nataliThaerAbushbak/Body-Mass-Health-Assistant-Web-App)** · [live ↗](https://bmiassistantapp-c5drfa3w.b4a.run/)<br/>
-<sub>PHP · Apache · Docker</sub>
-
-A health web app that calculates BMI and points users to goal-based resources. Fully Dockerized for reproducible setup.
-
-</td>
-<td width="50%" valign="top">
-
-**[💳 SpendWise](https://github.com/nataliThaerAbushbak/spendwise-flutter)** · [live ↗](https://spendwise-flutter.vercel.app)<br/>
-<sub>Flutter · Dart · Local storage</sub>
-
-A personal spending tracker with categorized expenses, clean card-based UI and on-device persistence.
-
-</td>
-</tr>
-</table>
+### `> capabilities`
 
 <img src="assets/capabilities.svg" width="100%" alt="Capability architecture: Data Engineering, Applied AI, Software Engineering"/>
 
 ### `> stack`
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,dart,flutter,java,php,mysql,postgres,docker,git,linux,vscode&perline=14&theme=dark" alt="Tech stack"/>
-</p>
+<img src="assets/generated/stack.svg" width="100%" alt="Technology stack by category"/>
 
 ### `> telemetry`
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nataliThaerAbushbak&theme=tokyonight&hide_border=true&background=070d1d&ring=818cf8&fire=e879f9&currStreakLabel=22d3ee" width="49%" alt="GitHub streak"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nataliThaerAbushbak&theme=tokyonight" width="49%" alt="Languages"/>
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nataliThaerAbushbak&theme=tokyonight" width="100%" alt="Contribution activity"/>
-</p>
+<img src="assets/generated/stats.svg" width="100%" alt="Engineering telemetry: contributions, repos, stars, languages"/>
+<p align="right"><sub>auto-refreshed daily by GitHub Actions</sub></p>
 
 <div align="center"><sub><code>// building reliable intelligence</code></sub></div>
